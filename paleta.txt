@@ -1,0 +1,22 @@
+
+Colores de la Paleta:
+#19443c (Verde Oscuro)
+
+#194441 (Verde-Azul Oscuro)
+
+#11302e (Verde más Oscuro)
+
+#442919 (Marrón Oscuro)
+
+#301d11 (Marrón muy Oscuro)
+
+Combinaciones y Usos:
+Fondo del Body: Utiliza el color #19443c (Verde Oscuro) como fondo principal para el body. Este color creará una base rica y elegante.
+
+Encabezados y Títulos: Usa #194441 (Verde-Azul Oscuro) para los encabezados y títulos. Esto proporcionará un buen contraste con el fondo y destacará los textos importantes.
+
+Texto Principal: Opta por #301d11 (Marrón muy Oscuro) para el texto principal. Es legible y crea un buen contraste sin ser demasiado fuerte.
+
+Botones y Llamadas a la Acción: Utiliza #442919 (Marrón Oscuro) para los botones y elementos de llamada a la acción. Este color llamará la atención del usuario hacia los elementos interactivos.
+
+Detalles y Bordes: Usa #11302e (Verde más Oscuro) para detalles, bordes y elementos decorativos. Esto añadirá profundidad y definición a tu diseño.
